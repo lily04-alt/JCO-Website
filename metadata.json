@@ -1,0 +1,6 @@
+{
+  "name": "JCO Oil and Gas Services Limited",
+  "description": "Industrial procurement, equipment supply, engineering support, maintenance, inspection, and logistics services in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
